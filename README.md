@@ -1,8 +1,10 @@
-# АТЛАС — сценарная мастерская
+# АТЛАС / ATLAS — сценарная мастерская
 
-Автономный визуальный редактор для разработки сериалов, фильмов и книг. Работает без регистрации, сервера, установки и сторонних библиотек.
+Сюжет можно собирать как систему взаимосвязанных событий: видеть их на графе, располагать по времени, вести персонажей, сюжетные линии и серии. Все эти представления работают с одним проектом. Редактор открывается прямо в браузере из одного HTML-файла, без регистрации, сервера и сторонних библиотек.
 
-[**Открыть демо**](https://vremennobeznika.github.io/atlas-story-editor/) · HTML / CSS / JavaScript · без сборки и внешних зависимостей
+[**Открыть демо**](https://vremennobeznika.github.io/atlas-story-editor/) · [Исходный редактор](index.html) · [Принцип работы](principle.svg)
+
+**EN:** Visual story planning for novels, films and series. Build a linked event graph, switch between timelines and boards, track characters and episodes, and export your project as JSON. Everything stays in your browser.
 
 ## Скриншоты
 
